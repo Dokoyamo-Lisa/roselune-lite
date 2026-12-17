@@ -4,7 +4,7 @@ Rosélune status-page themes for [Monitor（极简探针）](https://github.com/
 
 ## Stranding
 
-In Monitor, open **Themes → Upload theme**, upload `release/theme.tar.gz`, and activate **Rosélune Lite · Stranding**.
+In Monitor, open **Themes → Install from GitHub**, enter `https://github.com/Dokoyamo-Lisa/roselune-lite`, and activate **Rosélune Lite · Stranding**. You can also upload the [theme archive](https://github.com/Dokoyamo-Lisa/roselune-lite/releases/latest/download/theme.tar.gz).
 
 ```sh
 npm ci

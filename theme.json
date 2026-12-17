@@ -4,7 +4,7 @@
   "description": "Rosélune’s Stranding status page for Monitor, with a live world map, rain and network activity.",
   "version": "0.1.0",
   "author": "Dokoyamo-Lisa",
-  "url": "",
+  "url": "https://github.com/Dokoyamo-Lisa/roselune-lite",
   "config": [
     {
       "key": "hub_country",
